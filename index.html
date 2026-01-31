@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia - Futuristic Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="splash-screen">
+        <div class="splash-content">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo-transparent.png" alt="Loading" class="splash-logo">
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+            <p class="splash-text">INITIALIZING KNOWLEDGE BASE...</p>
+        </div>
+    </div>
+
+    <div class="background-animation"></div>
+
+    <main class="container hidden-content">
+        
+        <header class="hero">
+            <div class="logo-wrapper">
+                <img src="https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg" alt="Wiki Logo" class="wiki-logo">
+            </div>
+            <h1 class="fade-in-up delay-1">Wikipedia</h1>
+            <p class="fade-in-up delay-2">The Free Encyclopedia</p>
+        </header>
+
+        <section class="search-section fade-in-up delay-3">
+            <form action="https://en.wikipedia.org/w/index.php" method="get" target="_blank">
+                <div class="input-group">
+                    <input type="text" name="search" id="wiki-search" placeholder="Search 6M+ articles..." autocomplete="off" required>
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <input type="hidden" name="title" value="Special:Search">
+            </form>
+            
+            <div class="action-buttons">
+                <a href="https://en.wikipedia.org/wiki/Special:Random" target="_blank" class="lucky-btn">
+                    <i class="fas fa-dice"></i> Random Article
+                </a>
+            </div>
+        </section>
+
+        <nav class="languages">
+            <a href="https://en.wikipedia.org/" target="_blank" class="lang-card stagger">
+                <h3>English</h3>
+                <span>7,000,000+ Articles</span>
+            </a>
+            <a href="https://ja.wikipedia.org/" target="_blank" class="lang-card stagger">
+                <h3>日本語</h3>
+                <span>1,400,000+ Articles</span>
+            </a>
+            <a href="https://es.wikipedia.org/" target="_blank" class="lang-card stagger">
+                <h3>Español</h3>
+                <span>2,000,000+ Articles</span>
+            </a>
+            <a href="https://de.wikipedia.org/" target="_blank" class="lang-card stagger">
+                <h3>Deutsch</h3>
+                <span>3,000,000+ Articles</span>
+            </a>
+        </nav>
+
+        <footer class="sister-projects fade-in-up delay-5">
+            <p>Explore other Wikimedia projects:</p>
+            <div class="project-links">
+                <a href="https://www.wikibooks.org/" target="_blank">Wikibooks</a>
+                <a href="https://www.wikinews.org/" target="_blank">Wikinews</a>
+                <a href="https://www.wikisource.org/" target="_blank">Wikisource</a>
+                <a href="https://www.wikidata.org/" target="_blank">Wikidata</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
